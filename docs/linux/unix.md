@@ -17,6 +17,11 @@ has_toc: true
 {:toc}
 </details>
 
+# find the top 10 largest directories on your Linux system's root filesystem
+```bash
+du -Sh / --exclude=/proc --exclude=/dev --exclude=/boot --exclude=/bin --exclude=/media --exclude=/mnt --exclude=/sys | sort -rh | head -n 10
+```
+
 # show tls chain
 ```bash
 openssl s_client -connect hostname:443 -servername hostname -showcerts </dev/null 2>/dev/null
