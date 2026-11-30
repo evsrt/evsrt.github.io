@@ -14,6 +14,10 @@ has_toc: true
 {:toc}
 </details>
 
+# privacy.sexy
+Open-source tool to enforce privacy & security best-practices on Windows, macOS and Linux, because privacy is sexy
+<https://privacy.sexy/>
+
 # TLS Configurator
 Generate a secure, copy-paste TLS configuration for your server software.
 
